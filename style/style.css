@@ -5,14 +5,14 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: linear-gradient(135deg,#BC3A54, #600105);
-    font-family: Georgia, "Times New Roman", serif;
+    background: linear-gradient(180deg,#A667CA, #890C50);
+    /*font-family: Georgia, "Times New Roman", serif;*/
 }
 
 .carta {
     width: 900px; /* Hacemos la carta un poco más ancha para que quepan bien la foto y el texto juntos */
     max-width: 90%;
-    background: #F1E0D9;
+    background: #c4c1f8;
     padding: 45px;
     border-radius: 20px;
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
@@ -21,12 +21,21 @@ body {
 }
 
 h1 {
+    font-family: "Imperial Script", cursive;
     text-align: center;
-    color: #E44762;
+    color: #9e0559;
     margin-bottom: 40px;
-    font-size: 38px;
+    font-size: 95px;
 }
 
+p{
+    
+    font-family: 'Edu AU VIC WA NT Pre', serif;
+    color: #5e1480;
+    font-size: 34px;
+    line-height: 1.6;
+    font-weight: 500;
+}
 /* --- ESTRUCTURA ZIGZAG (FLEXBOX) --- */
 
 .bloque {
@@ -53,7 +62,7 @@ h1 {
 }
 
 .bloque p {
-    color: #600105;
+    color: #890C50;
     font-size: 24px; /* Ajustamos un poco el tamaño para que encaje bien en su columna */
     line-height: 1.6;
     text-align: justify;
@@ -73,7 +82,7 @@ h1 {
     max-width: 320px; /* Ancho máximo de las imágenes/fotos */
     border-radius: 15px; /* Esquinas redondeadas para las fotos */
     object-fit: cover;
-    box-shadow: 0 8px 20px #DB5F7B; /* Sombra elegante */
+    box-shadow: 0 8px 20px #af4c63; /* Sombra elegante */
 }
 
 /* --- ANIMACIÓN AL HACER SCROLL (JS) --- */
@@ -94,13 +103,12 @@ h1 {
 h3 {
     margin-top: 45px;
     text-align: right;
-    color: #E44762;
+    color: #b11a49;
     font-size: 26px;
 }
 
 .fecha {
     text-align: right;
-    color: #600105;
     font-size: 18px;
 }
 
